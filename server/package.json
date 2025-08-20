@@ -1,0 +1,29 @@
+{
+  "name": "todoexpresssetup",
+  "version": "1.0.0",
+  "description": "expresssetup practice",
+  "main": "express.js",
+  "type":"module",
+  "scripts": {
+   "start":"node express.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/meghana610/expressSetup3.git"
+  },
+  "keywords": [
+    "express",
+    "setup",
+    "steps",
+    "prsctice"
+  ],
+  "author": "Meghana",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/meghana610/expressSetup3/issues"
+  },
+  "homepage": "https://github.com/meghana610/expressSetup3#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
